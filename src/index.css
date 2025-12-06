@@ -1,0 +1,7 @@
+/* Tailwind CSS v4 - import the base styles */
+@import "tailwindcss";
+
+/* Custom base styles */
+body {
+  @apply bg-gray-50 text-gray-900 min-h-screen;
+}
